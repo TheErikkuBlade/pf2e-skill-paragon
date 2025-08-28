@@ -1,0 +1,75 @@
+{
+  "id": "pf2e-skill-paragon",
+  "title": "PF2e Skill Paragon",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "description": "<p>The unofficial module to integrate the Skill Paragon variant rule from Starfinder Second Edition. Included is also a homebrew variant of said variant rule of my own design. The module doesn't automatically add feats to the character sheet, but does include special class features to add to the character sheet to add limited semi-automation. It also adds categories to the feats tab of actor sheets when the correct settings are enabled.</p><p>The Starfinder Anachronism is not required, but recommended to enable, as the variant rule was initially made for Starfinder content.</p>",
+  "authors": [
+    {
+      "name": "Erikku Blade",
+      "discord": "erikkublade",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true,
+    "hotReload": {
+      "extensions": [
+        "json"
+      ]
+    }
+  },
+  "packs": [
+    {
+      "name": "features",
+      "label": "Features",
+      "path": "packs/features",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    },
+    {
+      "name": "journals",
+      "label": "Journals",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e",
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+        {
+      "name": "PF2e Skill Paragon",
+      "sorting": "a",
+      "packs": [
+        "features",
+        "journals"
+      ],
+      "folders": [],
+      "color": null
+    }
+    ],
+    "esmodules": [
+        "code/skill-paragon.js"
+    ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  }
+}
